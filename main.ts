@@ -3,8 +3,7 @@
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
-const EXCUSE =
-  "It won't print my contract. It sent it to the client with page two attached — the page that says do not send yet.";
+const EXCUSE = "It won't print my contract. It sent it to the client with page two attached — the page that says do not send yet.";
 
 function validate(line: string): void {
   const chars = [...line];
@@ -20,8 +19,7 @@ function validate(line: string): void {
 }
 
 function outputDir(): string {
-  const dir =
-    process.env.MAKEFUN_OUTPUT_DIR || process.env.OUTPUT_DIR || "/output";
+  const dir = process.env.MAKEFUN_OUTPUT_DIR || process.env.OUTPUT_DIR || "/output";
   mkdirSync(dir, { recursive: true });
   return dir;
 }
