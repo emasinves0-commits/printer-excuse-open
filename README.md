@@ -7,8 +7,7 @@
 A small program that writes one excuse line for the moment the printer dies
 with a deadline on the line:
 
-> It printed 40 test pages for Dave this morning. It knows mine is the one
-> with a deadline.
+> The printer isn't broken. It read the document and has concerns.
 
 ## Run
 
