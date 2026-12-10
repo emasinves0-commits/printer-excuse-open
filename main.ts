@@ -3,9 +3,10 @@
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
-const EXCUSE = "It won't print my contract. It sent it to the client with page two attached — the page that says do not send yet.";
+const EXCUSE =
+  "It won't print my contract. It sent it to the client with page two attached — the page that says do not send yet.";
 
-function validate(line: string): void {
+function validate(line: string) {
   const chars = [...line];
   if (chars.length < 1 || chars.length > 160) {
     throw new Error(`entry must be 1-160 characters, got ${chars.length}`);
@@ -18,13 +19,13 @@ function validate(line: string): void {
   }
 }
 
-function outputDir(): string {
+function outputDir() {
   const dir = process.env.MAKEFUN_OUTPUT_DIR || process.env.OUTPUT_DIR || "/output";
   mkdirSync(dir, { recursive: true });
   return dir;
 }
 
-function main(): void {
+function main() {
   validate(EXCUSE);
   const path = join(outputDir(), "entry.txt");
   writeFileSync(path, EXCUSE + "\n", "utf8");
