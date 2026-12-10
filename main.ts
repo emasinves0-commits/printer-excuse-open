@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
 const EXCUSE =
-  "The printer isn't broken. It read the document and has concerns.";
+  "It won't print my contract. It sent it to the client with page two attached — the page that says do not send yet.";
 
 function validate(line: string): void {
   const chars = [...line];
