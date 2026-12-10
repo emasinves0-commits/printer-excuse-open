@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
 const EXCUSE =
-  "It printed my resignation perfectly — forty copies, all in my boss's tray, and he's reading page one before I've decided to quit.";
+  "It won't print my contract. It sent it to the client with page two attached — the page that says do not send yet.";
 
 function validate(line: string): void {
   const chars = [...line];
